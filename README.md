@@ -30,7 +30,6 @@ A long-running Urdu magazine publisher wanted to move its printed monthly magazi
 - A **kid-friendly, playful** design for the children's magazine, completely different from the calm look of the adult one.
 - A site that stays **fast on cheap phones** and weak connections.
 - Tools so a small editorial team can upload a new issue every month **with a simple routine**, and review categories and text safely.
-- A **back office** (subscriber list, deliveries, postage, printed address tags) that runs next to the websites.
 
 ## The solution
 
@@ -39,7 +38,7 @@ A long-running Urdu magazine publisher wanted to move its printed monthly magazi
 - **Issue pages** with the cover, the page images of each article and a "Today's Talk" highlight, plus an **all-issues archive** with year filtering.
 - **Custom REST endpoints and code snippets** for image galleries per issue, category and series images, a hand-picked "featured" list with an audit check, and one-call cache clearing after each publish.
 - **Custom header, footer and mobile menu** (slide-in RTL drawer, sticky bar, animated logo) added as managed code snippets, so the theme stays update-safe.
-- **Membership:** free sign-up and a paid yearly plan, with article pages visible to members only. Card and PayPal payments are supported through the membership plugin.
+- **Membership:** free sign-up and a paid yearly plan, with article pages visible to members only. Integrated card and PayPal payments (ran for about 3 years until the client discontinued them).
 - **Speed and safety stack:** page caching, minification, a CDN with firewall in front of the site, login protection, spam-proof contact forms and Google analytics.
 
 ![Adult magazine home page](docs/screenshots/qsm-home-desktop.png)
@@ -68,14 +67,6 @@ A long-running Urdu magazine publisher wanted to move its printed monthly magazi
 - **Editor Review tool:** a read-only copy of the live site where an editor writes a comment under any text block. Comments are exported to Excel, and the tool never writes back to the website.
 - **YouTube search-optimisation toolkit:** title, description, tag and thumbnail sets for the cartoon channel, with a cross-check that compares what is live against the plan.
 
-### 4. The office system (back office)
-The publishing house also runs a database-backed **subscription and delivery system** for the printed magazine, supported next to the websites:
-- Subscriber master with city, area, delivery method and "care-of" parents, with tens of thousands of subscription and delivery records.
-- A monthly **Create Delivery** run that builds the delivery list from active, un-held subscriptions.
-- Delivered, returned and pending tracking; registered-post numbers, weights and postage.
-- **Printed mailing tags and delivery summaries** (Crystal Reports) and Excel, Word and CSV exports.
-- User levels and per-table permissions for office staff.
-
 ## Architecture
 
 ```mermaid
@@ -101,16 +92,11 @@ flowchart LR
     T2[Category Checker + bulk sync<br/>dry-run, backup, apply]
     T3[Editor Review copy of the site]
   end
-  subgraph Office[Office back office]
-    O1[(Subscribers and deliveries<br/>SQL database)]
-    O2[Staff web app + printed tags and reports]
-  end
   R1 --> CF --> QSM
   CF --> BQS
   T1 -->|REST, drafts first| BQS
   T2 -->|REST, with backups| BQS
   T3 -.read only.-> BQS
-  O2 --> O1
   QSM --- Yt[YouTube, Google analytics, payments]
   BQS --- Yt
 ```
@@ -121,12 +107,11 @@ flowchart LR
 |---|---|
 | CMS | WordPress (custom content types and taxonomies, block theme, child theme) |
 | Custom code | PHP snippets, custom REST endpoints, vanilla JavaScript and CSS (no heavy front-end frameworks) |
-| Membership and payments | Membership plugin with free and paid plans, card and PayPal gateways |
+| Membership and payments | Membership plugin with free and paid plans; integrated card and PayPal payments (ran for about 3 years until the client discontinued them) |
 | SEO and analytics | Yoast SEO, Google Site Kit, structured social-sharing images |
 | Performance and security | Page caching and minification, CDN and firewall, login protection, spam filtering |
 | Forms | Contact forms with an Urdu maths captcha |
 | Publishing tools | Python (image processing, REST automation), small web apps, headless-browser snapshots |
-| Office system | SQL Server database, Classic ASP staff app, Crystal Reports |
 | Languages | Urdu (RTL) and English |
 
 ## Results
@@ -165,7 +150,7 @@ flowchart LR
 - Custom content types, membership, subscriptions and paid content.
 - Speed and mobile performance audits and fixes.
 - Content migration and publishing automation, including bulk and safe bulk-edit tools.
-- Small internal web tools and back-office systems that work next to your website.
+- Custom editorial tools and small internal web apps for your team.
 
 ## Contact
 

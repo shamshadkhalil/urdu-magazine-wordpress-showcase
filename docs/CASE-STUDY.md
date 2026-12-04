@@ -10,7 +10,7 @@ Live sites: https://qalandarshaoormonthly.online and https://bachonkaqalandarsha
 
 ## 1. Background
 
-The publisher had printed magazines going back many years, a database-backed office system for subscribers and deliveries, and a small online presence. They wanted both magazines online as real, browsable archives, with members-only reading, and with two very different looks: calm and traditional for adults, bright and playful for children.
+The publisher had printed magazines going back many years and a small online presence. They wanted both magazines online as real, browsable archives, with members-only reading, and with two very different looks: calm and traditional for adults, bright and playful for children.
 
 Three constraints shaped the work:
 
@@ -43,7 +43,7 @@ Custom fields hold per-issue and per-article extras, and the home page highlight
 - A free plan (a PDF copy by email) and a paid yearly plan that includes the printed copy.
 - Article pages are visible to members only, while cover pages, issue pages and previews stay public.
 - Thank-you, checkout, login, account and redirect pages, all styled to match.
-- Payment gateways for card and PayPal are supported through the membership plugin.
+- Integrated card and PayPal payments (ran for about 3 years until the client discontinued them).
 
 ### Safety and speed
 - Page caching and minification, a CDN with firewall, login protection and spam filtering.
@@ -93,20 +93,7 @@ A read-only copy of the live site where an editor can write a comment under any 
 ### YouTube search optimisation
 Title, description, tag and thumbnail sets for the cartoon channel, and a cross-check that compares what is live against the plan.
 
-## 5. The office system
-
-Next to the websites, the office runs a subscription and delivery system for the printed magazine, supported as part of this engagement:
-
-- **Subscribers:** master list with legacy codes, customer types (subscriber, agent, overseas, honorary, institutions and others), cities and areas in English and Urdu.
-- **Subscriptions:** periods, copies, payment, delivery method, "care-of" parents, hold flags.
-- **Monthly delivery run:** builds the month's delivery list from active, un-held subscriptions, including parent and care-of rules.
-- **Tracking:** delivered, returned and pending, registered-post numbers, weight and postage slabs.
-- **Printing:** mailing tags and delivery and post-office summaries as Crystal Reports; exports to Excel, Word, HTML and CSV.
-- **Access:** staff logins with user levels and per-table permissions.
-
-The data in this system is private and is not shown here.
-
-## 6. Performance work
+## 5. Performance work
 
 The children's site was visually rich, and that cost CPU. An audit with a headless browser on an emulated phone (390 by 844, 4x slower CPU, no cache) found 68 to 92 infinite animations per page, most of them off screen, plus per-frame layout from animated margins and positions.
 
@@ -133,16 +120,16 @@ The children's site was visually rich, and that cost CPU. An audit with a headle
 
 Every change had a backup, a rollback script and a before and after capture to check that nothing looked different.
 
-## 7. Lessons learned
+## 6. Lessons learned
 
 - On a heavily designed site, **animation cost is the first thing to measure**, not image size.
 - Keep custom code in **snippets and small endpoints**, never in the theme, so updates stay safe.
 - For archives with thousands of posts, **dry-run, backup, apply** is the only sane way to bulk-edit.
 - A **read-only review copy** of the site gets better editor feedback than screenshots and email.
 
-## 8. Technology summary
+## 7. Technology summary
 
-WordPress, custom content types and taxonomies, block theme and child theme, PHP snippets, custom REST endpoints, vanilla JS and CSS, membership plugin with card and PayPal gateways, Yoast SEO, Google Site Kit, page cache and minification, CDN and firewall, Python tooling, headless-browser testing, SQL Server and Classic ASP for the office system.
+WordPress, custom content types and taxonomies, block theme and child theme, PHP snippets, custom REST endpoints, vanilla JS and CSS, membership plugin with free and paid plans, integrated card and PayPal payments (ran for about 3 years until the client discontinued them), Yoast SEO, Google Site Kit, page cache and minification, CDN and firewall, Python tooling and headless-browser testing.
 
 ---
 
