@@ -43,7 +43,7 @@ Custom fields hold per-issue and per-article extras, and the home page highlight
 - A free plan (a PDF copy by email) and a paid yearly plan that includes the printed copy.
 - Article pages are visible to members only, while cover pages, issue pages and previews stay public.
 - Thank-you, checkout, login, account and redirect pages, all styled to match.
-- Integrated card and PayPal payments (ran for about 3 years until the client discontinued them).
+- Custom Stripe payment gateway integration for card payments, including Stripe business account setup and ongoing compliance filings; ran about 3 years until the client discontinued payments.
 
 ### Safety and speed
 - Page caching and minification, a CDN with firewall, login protection and spam filtering.
@@ -129,7 +129,7 @@ Every change had a backup, a rollback script and a before and after capture to c
 
 ## 7. Technology summary
 
-WordPress, custom content types and taxonomies, block theme and child theme, PHP snippets, custom REST endpoints, vanilla JS and CSS, membership plugin with free and paid plans, integrated card and PayPal payments (ran for about 3 years until the client discontinued them), Yoast SEO, Google Site Kit, page cache and minification, CDN and firewall, Python tooling and headless-browser testing.
+WordPress, custom content types and taxonomies, block theme and child theme, PHP snippets, custom REST endpoints, vanilla JS and CSS, membership plugin with free and paid plans, custom Stripe payment gateway integration for card payments, including Stripe business account setup and ongoing compliance filings (ran about 3 years until the client discontinued payments), Yoast SEO, Google Site Kit, page cache and minification, CDN and firewall, Python tooling and headless-browser testing.
 
 ---
 

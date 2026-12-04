@@ -38,7 +38,7 @@ A long-running Urdu magazine publisher wanted to move its printed monthly magazi
 - **Issue pages** with the cover, the page images of each article and a "Today's Talk" highlight, plus an **all-issues archive** with year filtering.
 - **Custom REST endpoints and code snippets** for image galleries per issue, category and series images, a hand-picked "featured" list with an audit check, and one-call cache clearing after each publish.
 - **Custom header, footer and mobile menu** (slide-in RTL drawer, sticky bar, animated logo) added as managed code snippets, so the theme stays update-safe.
-- **Membership:** free sign-up and a paid yearly plan, with article pages visible to members only. Integrated card and PayPal payments (ran for about 3 years until the client discontinued them).
+- **Membership:** free sign-up and a paid yearly plan, with article pages visible to members only. Custom Stripe payment gateway integration for card payments, including Stripe business account setup and ongoing compliance filings; ran about 3 years until the client discontinued payments.
 - **Speed and safety stack:** page caching, minification, a CDN with firewall in front of the site, login protection, spam-proof contact forms and Google analytics.
 
 ![Adult magazine home page](docs/screenshots/qsm-home-desktop.png)
@@ -107,7 +107,7 @@ flowchart LR
 |---|---|
 | CMS | WordPress (custom content types and taxonomies, block theme, child theme) |
 | Custom code | PHP snippets, custom REST endpoints, vanilla JavaScript and CSS (no heavy front-end frameworks) |
-| Membership and payments | Membership plugin with free and paid plans; integrated card and PayPal payments (ran for about 3 years until the client discontinued them) |
+| Membership and payments | Membership plugin with free and paid plans; custom Stripe payment gateway integration for card payments, including Stripe business account setup and ongoing compliance filings (ran about 3 years until the client discontinued payments) |
 | SEO and analytics | Yoast SEO, Google Site Kit, structured social-sharing images |
 | Performance and security | Page caching and minification, CDN and firewall, login protection, spam filtering |
 | Forms | Contact forms with an Urdu maths captcha |
