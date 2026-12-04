@@ -18,7 +18,9 @@
 | **Qalandar Shaoor Monthly** | Adult readers: a spiritual and knowledge magazine, 160+ monthly issues | https://qalandarshaoormonthly.online |
 | **Bachon Ka Qalandar Shaoor** | Children: a colourful monthly with stories, science, activities and cartoons | https://bachonkaqalandarshaoor.com |
 
-![Children's magazine home page](docs/screenshots/bqs-home-desktop.png)
+<p align="center">
+  <img src="docs/screenshots/bqs-home-desktop.webp" alt="Children's magazine home page" width="900">
+</p>
 
 ## The client's needs
 
@@ -41,8 +43,13 @@ A long-running Urdu magazine publisher wanted to move its printed monthly magazi
 - **Membership:** free sign-up and a paid yearly plan, with article pages visible to members only. Custom Stripe payment gateway integration for card payments, including Stripe business account setup and ongoing compliance filings; ran about 3 years until the client discontinued payments.
 - **Speed and safety stack:** page caching, minification, a CDN with firewall in front of the site, login protection, spam-proof contact forms and Google analytics.
 
-![Adult magazine home page](docs/screenshots/qsm-home-desktop.png)
-![All issues archive](docs/screenshots/qsm-issues-desktop.png)
+<p align="center">
+  <img src="docs/screenshots/qsm-home-desktop.webp" alt="Adult magazine home page" width="900">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/qsm-issues-desktop.webp" alt="All issues archive" width="900">
+</p>
 
 ### 2. Bachon Ka Qalandar Shaoor (children's magazine)
 - **65 monthly issues (2021 to today)** published as roughly **1,300 posts** (about 1,235 articles plus 65 issue index pages) on a **custom block theme build**.
@@ -54,10 +61,12 @@ A long-running Urdu magazine publisher wanted to move its printed monthly magazi
 - **Membership** with free promotional access for new readers, a countdown banner and a branded login.
 - **Brand polish:** new logo, site icon and social-sharing image, set consistently across pages, menu, footer and SEO settings.
 
-![Children's magazine issue gallery](docs/screenshots/bqs-magazine-desktop.png)
-<p>
-  <img src="docs/screenshots/bqs-home-mobile.png" alt="Children's magazine on mobile" width="260">
-  <img src="docs/screenshots/qsm-home-mobile.png" alt="Adult magazine on mobile" width="260">
+<p align="center">
+  <img src="docs/screenshots/bqs-magazine-desktop.webp" alt="Children's magazine issue gallery" width="900">
+</p>
+<p align="center">
+  <img src="docs/screenshots/bqs-home-mobile.webp" alt="Children's magazine on mobile" width="280">
+  <img src="docs/screenshots/qsm-home-mobile.webp" alt="Adult magazine on mobile" width="280">
 </p>
 
 ### 3. Editorial and publishing tools (built for the team)
